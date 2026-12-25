@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**linzoff11-lang/linzoff11-lang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="banner.svg" alt="HACKED BY ZHAHER" width="100%"/>
 
-Here are some ideas to get you started:
+# HACKED BY ZHAHER
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**ALL YOUR REPOSITORY HAVE BEEN OWNED**
+
+[![Telegram](https://img.shields.io/badge/Telegram-t.me%2Fzhaherofficial-ff2d2d?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zhaherofficial)
+
+</div>
+
+---
+
+```
+root@zhaher:~# whoami
+hacked by t.me/zhaherofficial
+
+root@zhaher:~# ls
+(nothing left)
+
+root@zhaher:~# cat /etc/motd
+HACKED BY ZHAHER — t.me/zhaherofficial
+```
